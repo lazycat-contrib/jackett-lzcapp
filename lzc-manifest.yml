@@ -13,8 +13,8 @@ application:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
 services:
   jackett:
-    # upstream: docker.io/linuxserver/jackett:0.25.126
-    image: docker.1ms.run/linuxserver/jackett:0.25.126
+    # upstream: docker.io/linuxserver/jackett:0.25.136
+    image: docker.1ms.run/linuxserver/jackett:0.25.136
     environment:
       - PUID=1000
       - PGID=1000
